@@ -1,0 +1,19 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.6)
+
+2025-10-18T17:07:05.556+05:30  INFO 70243 --- [Productapi] [           main] c.e.productapi.ProductapiApplication     : Starting ProductapiApplication v0.0.1-SNAPSHOT using Java 17.0.16 with PID 70243 (/Users/shalinshah/Developer-Shalin /SpringBoot/productapi/target/productapi-0.0.1-SNAPSHOT.jar started by shalinshah in /Users/shalinshah/Developer-Shalin /SpringBoot/productapi)
+2025-10-18T17:07:05.557+05:30  INFO 70243 --- [Productapi] [           main] c.e.productapi.ProductapiApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-10-18T17:07:05.848+05:30  INFO 70243 --- [Productapi] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2025-10-18T17:07:05.853+05:30  INFO 70243 --- [Productapi] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-18T17:07:05.853+05:30  INFO 70243 --- [Productapi] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-18T17:07:05.863+05:30  INFO 70243 --- [Productapi] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-18T17:07:05.863+05:30  INFO 70243 --- [Productapi] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 285 ms
+2025-10-18T17:07:05.981+05:30  INFO 70243 --- [Productapi] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 58939 (http) with context path '/'
+2025-10-18T17:07:05.987+05:30  INFO 70243 --- [Productapi] [           main] c.e.productapi.ProductapiApplication     : Started ProductapiApplication in 0.585 seconds (process running for 0.753)
